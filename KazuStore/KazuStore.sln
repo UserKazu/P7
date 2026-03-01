@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KazuStore.Domain", "KazuStore.Domain\KazuStore.Domain.csproj", "{67B885B6-0659-45D8-955B-7E68B3147D25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KazuStore.Application", "KazuStore.Application\KazuStore.Application.csproj", "{004E1FF8-5846-4B33-8307-26FBCF331FF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KazuStore.Infrastructure", "KazuStore.Infrastructure\KazuStore.Infrastructure.csproj", "{1E907E7E-18DC-4FC2-B303-7D42CD9518C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KazuStore.Presentation", "KazuStore.Presentation\KazuStore.Presentation.csproj", "{B8C7816C-72C3-4C36-B404-DAC478A864FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67B885B6-0659-45D8-955B-7E68B3147D25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67B885B6-0659-45D8-955B-7E68B3147D25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67B885B6-0659-45D8-955B-7E68B3147D25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67B885B6-0659-45D8-955B-7E68B3147D25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{004E1FF8-5846-4B33-8307-26FBCF331FF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{004E1FF8-5846-4B33-8307-26FBCF331FF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{004E1FF8-5846-4B33-8307-26FBCF331FF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{004E1FF8-5846-4B33-8307-26FBCF331FF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E907E7E-18DC-4FC2-B303-7D42CD9518C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E907E7E-18DC-4FC2-B303-7D42CD9518C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E907E7E-18DC-4FC2-B303-7D42CD9518C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E907E7E-18DC-4FC2-B303-7D42CD9518C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8C7816C-72C3-4C36-B404-DAC478A864FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8C7816C-72C3-4C36-B404-DAC478A864FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8C7816C-72C3-4C36-B404-DAC478A864FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8C7816C-72C3-4C36-B404-DAC478A864FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

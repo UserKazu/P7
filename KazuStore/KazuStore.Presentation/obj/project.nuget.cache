@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "CJ95Kwd1S1BiNy49ioSXPQWPA4IfXnAm1/VEh2QXS2Ps+/lZnF7+nApJSbuOPVJaMQarIH2bk7qPDIBMBoNmGQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\User\\Downloads\\project\\KazuStore\\KazuStore.Presentation\\KazuStore.Presentation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\mediatr\\12.0.1\\mediatr.12.0.1.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\7.0.0\\microsoft.extensions.dependencyinjection.7.0.0.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\7.0.0\\microsoft.extensions.dependencyinjection.abstractions.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
